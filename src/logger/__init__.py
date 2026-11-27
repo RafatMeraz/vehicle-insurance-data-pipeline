@@ -5,7 +5,7 @@ from from_root import from_root
 from datetime import datetime
 
 LOG_DIR = "logs"
-LOG_FILE = f"{datetime.now().strftime('%Y-%m-%d_%H-%M-%S')}.log"
+LOG_FILE = f"{datetime.now().strftime('%Y-%m-%d')}.log"
 MAX_LOG_SIZE = 5 * 1024 * 1024 # 5MB
 BACKUP_COUNT = 5 # max number of log files to keep
 
@@ -36,5 +36,5 @@ def configure_logger():
     logger.addHandler(file_handler)
     logger.addHandler(console_handler)
 
-if __name__ == "__main__":
-    configure_logger()
+
+configure_logger()
