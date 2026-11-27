@@ -7,7 +7,11 @@ authors = [
     { name = "RafatMeraz", email = "razhossain201@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "ipykernel>=7.4.0",
+    "pandas>=3.1.1",
+    "pymongo>=4.20.2",
+]
 
 [project.scripts]
 vehicle-insurance-data-pipeline = "vehicle_insurance_data_pipeline:main"
